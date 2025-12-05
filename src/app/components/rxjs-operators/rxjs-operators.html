@@ -1,0 +1,73 @@
+<div class="aline">
+    <h1>RxJs Operators</h1>
+</div>
+<mat-divider></mat-divider>
+<div>
+    <div>
+        <h2>Map Operator</h2>
+        <span>Get values from 1 to 100 which is divisible by selected value</span>
+        <span><button mat-raised-button (click)="getdata('map','+')" color="primary">++</button></span>
+        <span>{{mapcount()}}</span>
+        <span><button mat-raised-button (click)="getdata('map','-')" color="primary">--</button></span>
+        @for (item of maparr; track $index) {
+        <button>{{item}}</button>
+        }
+    </div>
+    <mat-divider></mat-divider>
+    <div>
+        <h2>Filter Operator</h2>
+        <span>Get values from 1 to 100 which is divisible by selected value</span>
+        <span><button mat-raised-button (click)="getdata('filter','+')" color="primary">++</button></span>
+        <span>{{filtercount()}}</span>
+        <span><button mat-raised-button (click)="getdata('filter','-')" color="primary">--</button></span>
+        @for (item of filterarr; track $index) {
+        <button>{{item}}</button>
+        }
+    </div>
+    <mat-divider></mat-divider>
+    <div>
+        <h2>Fork Join Operator</h2>
+        <span>Get list of user from multiple request using forkjion</span>
+        <span><button mat-raised-button (click)="getforkUsers()" color="primary">GetUser</button></span>
+        <div>
+            <span><button mat-raised-button (click)="showuser(true,'fork')" color="primary">ShowUsers</button></span>
+            <span><button mat-raised-button (click)="hideUsers(false,'fork')" color="primary">HideUsers</button></span>
+        </div>
+        <div *ngIf="fuserflag()">
+            <div *ngFor="let user of forkUserdata">
+                <div>Name : {{user.name}}</div>
+            </div>
+        </div>
+    </div>
+    <mat-divider></mat-divider>
+    <div>
+        <h2>MeargMap Operator</h2>
+        <span>Get list of user from multiple request using MeargMap</span>
+        <span><button mat-raised-button (click)="getMeargUser()" color="primary">GetUser</button></span>
+        <div>
+            <span><button mat-raised-button (click)="showuser(true,'mearg')" color="primary">ShowUser</button></span>
+            <span><button mat-raised-button (click)="hideUsers(false,'mearg')" color="primary">HideUsers</button></span>
+        </div>
+        <div *ngIf="muserflag()">
+            <div *ngFor="let user of meargUserdata">
+                <div>Name : {{user.name}}</div>
+            </div>
+        </div>
+    </div>
+    <mat-divider></mat-divider>
+    <div>
+        <h2>ConcatMap Operator</h2>
+        <span>Get list of user from multiple request using ConcatMap</span>
+        <span><button mat-raised-button (click)="getConcatUser()" color="primary">GetUser</button></span>
+        <div>
+            <span><button mat-raised-button (click)="showuser(true,'concat')" color="primary">ShowUser</button></span>
+            <span><button mat-raised-button (click)="hideUsers(false,'concat')"
+                    color="primary">HideUsers</button></span>
+        </div>
+        <div *ngIf="cuserflag()">
+            <div *ngFor="let user of concatUserdata">
+                <div>Name : {{user.name}}</div>
+            </div>
+        </div>
+    </div>
+</div>

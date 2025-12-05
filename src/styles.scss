@@ -1,0 +1,25 @@
+/* You can add global styles to this file, and also import other style files */
+@import url('@angular/material/prebuilt-themes/indigo-pink.css');
+
+.aline{
+    text-align: center;
+}
+
+.rowFlex{
+    flex-direction: row;
+    display: flex;
+}
+
+.marquee{
+    background-color: green;
+    color: white;
+}
+
+.flex{
+    flex-direction: row;
+    float: left;
+    display: flex;
+    font-weight: bold;
+    margin: 1% 0%;
+    width: 100%;
+}
