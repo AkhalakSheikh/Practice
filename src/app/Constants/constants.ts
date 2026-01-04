@@ -6,6 +6,7 @@ export const constants = {
         inputandoutput:'@Input() is a decorator in Angular that allows a child component to receive data from a parent component.  and   @Output() is a decorator that allows a child component to send data or events to its parent component. It is typically used with EventEmitter to create custom events.',
         viewChild:'@ViewChild() is a decorator that allows you to access a child component, directive, or DOM element from a parent component class after the view has been initialized.',
         viewChildren:'@ViewChildren() is a decorator that allows you to access multiple child components, directives, or DOM elements from a parent component class after the view has been initialized.',
-        canActivate:'canactivate'
+        canActivate:'canactivate',
+        siblings:'Example of sharing data between two Siblings'
     }
 }

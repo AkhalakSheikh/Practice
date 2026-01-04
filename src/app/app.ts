@@ -7,6 +7,7 @@ import { MaterialModule } from './material/material.module';
 import { FormService } from './services/formServices';
 import { AuthGuard } from './guards/authguard';
 import { RoutService } from './services/routService';
+import { Connservice } from './services/connservice';
 // import { RoutService } from './services/routservice';
 
 
@@ -15,7 +16,7 @@ import { RoutService } from './services/routService';
   imports: [RouterOutlet,CommonModule, MaterialModule, CommonPipe, CustomDirective],
   templateUrl: './app.html',
   styleUrl: './app.scss',
-  providers:[FormService, AuthGuard],
+  providers:[FormService,Connservice, AuthGuard],
   schemas:[CUSTOM_ELEMENTS_SCHEMA]
 })
 export class App implements OnInit{
@@ -29,7 +30,8 @@ export class App implements OnInit{
     'viewchild',
     'viewchildren',
     'canactivated',
-    'Rxjs Operators'
+    'Rxjs Operators',
+    'sibling'
   ]
   routflags=[
     'CanActivate'

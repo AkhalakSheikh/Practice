@@ -16,5 +16,6 @@ export const routes: Routes = [
     {path:'viewchildren', loadComponent:()=> import('./components/viewchildren/viewchildren').then(c=> c.ViewChildrens)},
     {path:'canactivated', loadComponent:()=> import('./components/canactivated/canactivated').then(c=> c.Canactivated), canActivate:[AuthGuard]},
     {path : 'Dynamicform', loadComponent:()=> import('./components/reactivedynamicform/reactivedynamicform').then(c=> c.Reactivedynamicform)},
-    {path:'Rxjs Operators', loadComponent:()=> import('./components/rxjs-operators/rxjs-operators').then(c=> c.RxjsOperators)}
+    {path:'Rxjs Operators', loadComponent:()=> import('./components/rxjs-operators/rxjs-operators').then(c=> c.RxjsOperators)},
+    {path:'sibling', loadComponent:()=> import('./components/siblings/sibling').then(c=> c.Sibling)}
 ];
